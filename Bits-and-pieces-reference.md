@@ -3,4 +3,49 @@ A number of other gadgets are available for you to use throughout the day. Feel 
 
 ## PicoW 
 
-Each group can also use a WiFi-enabled Raspberry Pi Pico, in addition to the Pico that is included in the kit. 
+Each group can also use a WiFi-enabled Raspberry Pi Pico, in addition to the Pico that is included in the kit. See the [getting started tutorial](https://projects.raspberrypi.org/en/projects/get-started-pico-w/2) to quickly connect the pico to the internet or make a hotspot. You can quickly create APIs using the [MicroDot](https://github.com/miguelgrinberg/microdot) Flask-like library. 
+
+## 2x IR break beam sensor
+
+Use it to detect things passing through its line of sight. See [description] for info on how to use it. 
+
+## 2x Mini PIR motion sensor
+
+Sense things moving - [usage info](https://thepihut.com/products/breadboard-friendly-mini-pir-motion-sensor-with-3-pin-header?variant=39749999788227)
+
+## 2x 64x32 LCD panel
+
+Use it to display stuff - some instructions [here](https://www.waveshare.com/wiki/RGB-Matrix-P4-64x32) but be prepared to roll up your sleeves. 
+
+## Capacitative soil moisture sensors
+
+Use to detect when plants need to be watered. Combine with PicoW for some IoT action. Check out an example [here](https://how2electronics.com/capacitive-soil-moisture-sensor-with-raspberry-pi-pico/). 
+
+## Adafruit RGB light and gesture sensor
+
+Proximity, ambient light, etc. Check out the adafruit guide [here](https://learn.adafruit.com/adafruit-apds9960-breakout).
+
+## Ultrasonic distance sensor
+
+Sense pretty accurate distance to objects up to 8m away. _Warning_: must be used with a 3.3V voltage regulator or **you will fry the Pico**! Come ask if you're not sure what that means, it's very easy. 
+
+## Time-of-flight 8x8 distance and luminosity sensor
+
+This thing is basically a low-res distance-aware camera. Use it for gesture recognition or train it to detect objects. Check out the [tutoral](https://learn.pimoroni.com/article/micropython-and-vl53l5cx) to get an idea of how to use it. 
+
+See [here](https://gist.github.com/rokroskar/63a734125fff2592fe3a56195fb7cabe) for example code to stream and display images over USB from the pico to the host machine. 
+
+## 16x2 LCD (with an I2C backpack)
+
+Display 2 lines of text - see [here](https://github.com/T-622/RPI-PICO-I2C-LCD) for code to use it. 
+
+![image](https://github.com/rokroskar/wwa-maker-day/assets/3353586/c3288c4c-ff06-49e0-9ae7-c17bffd1febc)
+
+## Servo motor
+
+Make things move around - see [here](https://www.instructables.com/Servo-Motor-Control-Using-Raspberry-Pi-Pico/) for some inspiration. 
+
+## Temperature probe
+
+As it says on the tin
+
