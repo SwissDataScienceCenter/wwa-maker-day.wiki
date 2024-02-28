@@ -1,6 +1,6 @@
 # WWA Maker Day 2024
 
-**Goal of the day**: build something!
+**Goal of the day**: build something for the new office space
 
 ## Setup
 
