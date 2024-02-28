@@ -1,7 +1,5 @@
 # WWA Maker Day 2024
 
-Some resources to help us get going with making cool things!
-
 **Goal of the day**: build something!
 
 ## Setup
