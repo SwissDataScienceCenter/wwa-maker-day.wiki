@@ -29,11 +29,15 @@ Proximity, ambient light, etc. Check out the adafruit guide [here](https://learn
 
 Sense pretty accurate distance to objects up to 8m away. _Warning_: must be used with a 3.3V voltage regulator or **you will fry the Pico**! Come ask if you're not sure what that means, it's very easy. 
 
+![image](https://github.com/rokroskar/wwa-maker-day/assets/3353586/984dbe44-ba93-40e7-b88e-96fc3fe5c654)
+
 ## Time-of-flight 8x8 distance and luminosity sensor
 
 This thing is basically a low-res distance-aware camera. Use it for gesture recognition or train it to detect objects. Check out the [tutoral](https://learn.pimoroni.com/article/micropython-and-vl53l5cx) to get an idea of how to use it. 
 
 See [here](https://gist.github.com/rokroskar/63a734125fff2592fe3a56195fb7cabe) for example code to stream and display images over USB from the pico to the host machine. 
+
+![image](https://github.com/rokroskar/wwa-maker-day/assets/3353586/44273eac-bd39-4e2c-aa34-6d5f76d715b6)
 
 ## 16x2 LCD (with an I2C backpack)
 
