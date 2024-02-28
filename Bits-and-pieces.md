@@ -39,12 +39,6 @@ See [here](https://gist.github.com/rokroskar/63a734125fff2592fe3a56195fb7cabe) f
 
 ![image](https://github.com/rokroskar/wwa-maker-day/assets/3353586/44273eac-bd39-4e2c-aa34-6d5f76d715b6)
 
-## 16x2 LCD (with an I2C backpack)
-
-Display 2 lines of text - see [here](https://github.com/T-622/RPI-PICO-I2C-LCD) for code to use it. 
-
-![image](https://github.com/rokroskar/wwa-maker-day/assets/3353586/c3288c4c-ff06-49e0-9ae7-c17bffd1febc)
-
 ## Servo motor
 
 Make things move around - see [here](https://www.instructables.com/Servo-Motor-Control-Using-Raspberry-Pi-Pico/) for some inspiration. 
