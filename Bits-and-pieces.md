@@ -5,6 +5,10 @@ A number of other gadgets are available for you to use throughout the day. Feel 
 
 Each group can also use a WiFi-enabled Raspberry Pi Pico, in addition to the Pico that is included in the kit. See the [getting started tutorial](https://projects.raspberrypi.org/en/projects/get-started-pico-w/2) to quickly connect the pico to the internet or make a hotspot. You can quickly create APIs using the [MicroDot](https://github.com/miguelgrinberg/microdot) Flask-like library. 
 
+## 7x photo transistor
+
+Use it to detect light levels - [info here](https://thepihut.com/products/photo-transistor-light-sensor?variant=27740141521).
+
 ## 2x IR break beam sensor
 
 Use it to detect things passing through its line of sight. See [description] for info on how to use it. 
