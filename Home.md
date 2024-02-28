@@ -18,4 +18,4 @@ Most people probably have never programmed a microcontroller, so work through th
 
 ## Additional gear
 
-Apart from the Let it Glow kits, we have a number of other gadgets that you can use throughout the day to build cool stuff. 
+Apart from the Let it Glow kits, we have a number of other gadgets that you can use throughout the day to build cool stuff. See the [[Bits and pieces|Bits and pieces]] page for info on what is available. There is also a [[Software page|Software]] with some tips about libraries and frameworks. 
