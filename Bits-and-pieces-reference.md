@@ -1,4 +1,4 @@
-A number of other gadgets are available for you to use throughout the day. Feel free to play around with them and make them do things. 
+A number of other gadgets are available for you to use throughout the day. Feel free to play around with them and make them do things! There are potentially other things floating around so feel free to add to this list or augment the information. 
 
 
 ## PicoW 
