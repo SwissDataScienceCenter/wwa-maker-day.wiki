@@ -41,6 +41,8 @@ This thing is basically a low-res distance-aware camera. Use it for gesture reco
 
 See [here](https://gist.github.com/rokroskar/63a734125fff2592fe3a56195fb7cabe) for example code to stream and display images over USB from the pico to the host machine. 
 
+[A neat project](https://www.youtube.com/watch?v=R3ijq8uh_zs) using this sensor. 
+
 ![image](https://github.com/rokroskar/wwa-maker-day/assets/3353586/44273eac-bd39-4e2c-aa34-6d5f76d715b6)
 
 ## Servo motor
